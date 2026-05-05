@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bird website</title>
+
+    <style>
+         body {
+            font-family: Georgia, Helvetica, sans-serif;
+        }   
+        /* Style for the box */
+        .border-box {
+            border: 10px solid  rgb(39,83,23); /* thickness, style, color */
+            height: 100vh;   /* full screen height */
+            width: 99%;    /* full screen width */
+            background-color: #F3F1E6; /* optional background */
+        }
+    </style>
+
+</head>
+<style>
+h1 {
+  margin-top: -50px; 
+
+  margin-left: 100px;  /* Move right */
+}
+h2 { margin-top:40px; 
+  margin-left: 100px;
+  font-size: 30px;
+}
+
+    input {
+            position: relative; /* allows movement without removing it from normal flow */
+            left: 1000px;         /* move 50px to the right */
+            top: -140px;          /* move 20px down */
+            border-radius: 5px;
+            width: 450px;       /* Controls horizontal size */
+            height: 40px;       /* Controls vertical size */
+            border: 3px solid #333; /* Optional: thicker border */
+            padding: 5px;      /* Adds space inside the box */
+            font-size: 20px;    /* Makes text inside bigger */
+            font-family: Georgia, Helvetica, sans-serif;
+            color:  #000000;
+           
+            
+    } 
+    input::placeholder {
+                  color: black;           /* placeholder text */
+                            }      
+    
+</style>
+     
+ <style>
+    .account-box {
+        position: relative;
+        left: 50px;
+        top: -20px;
+        border: 10px solid  rgb(39,83,23);
+        height: 500px;   /* full screen height */
+            width: 1300px;    /* full screen width */
+         background-color: #000000
+         
+    }
+    p { 
+        position: relative;
+        left: 700px; 
+        top: 70px;
+        font-size: 40px;
+        color: #F3F1E6;
+           
+
+    }
+ </style>
+ <style>
+   
+        /* This moves only the paragraph with id="special" */
+        #create {
+            position: relative; /* allows movement without removing it from normal flow */
+            left: 780px;         /* move 50px to the right */
+            bottom: 170px;          /* move 20px down */
+            color: #F3F1E6;
+
+        }
+</style>
+<style>
+    .image-container {
+        position: relative;
+        left:10px;
+        top: -370px;
+        width: 650px;
+            height: 470px;
+            
+            background-image: url("Picture3.jpg");
+            
+    } 
+</style>
+<style>
+#bird {
+  position: relative;
+  top: 80px;
+  right: 80px;
+}
+</style>
+
+<body>
+    <div class="border-box">
+        
+     <img src="house.svg" alt="house" width="80">
+     <img id = "bird"src="bird icon.png" alt="bird-icon" width="80">
+      <h1 style="text-decoration: underline;"> Home</h1>
+      <h2 style="text-decoration: underline;"> Login </h2>
+       <input type="text" placeholder="search">
+     <div class="account-box">
+        <p> Welcome to the Centrala 
+        <br />Trust for Ornithology (CTO) 
+        <br />message board  here you can 
+        <br />post, view and edit, bird 
+        <br />sightings
+        
+        </p>
+        <p id="create" style="text-decoration: underline;">Create an account 
+          </p>
+        <div class="image-container">
+              
+        </div>
+     </div>  
+
+   
+    </div>
+</body>
+</html>

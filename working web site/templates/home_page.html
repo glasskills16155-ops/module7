@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bird website</title>
+
+    <style>
+         body {
+            font-family: Georgia, Helvetica, sans-serif; /* font style for the page */
+        }   
+        
+        .border-box {
+            border: 10px solid  rgb(39,83,23); /* style for the box for the backround */
+            height: 100vh;   
+            width: 99%;    
+            background-color: #F3F1E6; 
+        }
+    </style>
+
+</head>
+<style>
+h1 {
+  margin-top: -3%; /* positon for the word "home" */
+  margin-left: 6%;  
+}
+h2 { margin-top: 2%; /* positon for the login link */
+  margin-left: 7%;
+  font-size: 180%;
+}
+
+    input {
+            position: absolute; /* style for the search bar */
+            left: 67%;         
+            top: 5%;         
+            border-radius: 9px;
+            width: 30%;       
+            height: 5%;       
+            border: 3px solid #333; 
+            padding: 5px;      
+            font-size: 120%;    
+            font-family: Georgia, Helvetica, sans-serif;
+            color:  #000000;
+           
+            
+    } 
+    input::placeholder {
+                  color: black; /*color for the place holder text */
+                            }      
+    
+</style>
+     
+ <style>
+    .account-box {
+        position: absolute; /* style for the black box */
+        left: 7%;
+        top: 28%;
+        border: 10px solid  rgb(39,83,23);
+        height: 70%;   
+            width: 80%;    
+         background-color: #000000
+         
+    }
+    p { 
+        position: relative; /* style for the opening greating */
+        left: 55%; 
+        top: 10%;
+        font-size: 250%;
+        color: #F3F1E6;
+           
+
+    }
+ </style>
+ <style>
+        #create {position: absolute; /* style for the "create an account" link */
+            color: #F3F1E6;
+            display: inline-block;
+             margin-top: 1%;
+             margin-left: 5%;
+        }
+</style>
+<style>
+    .image-container {
+        position: absolute; /* style for Robin image */
+        left:0%;
+        top: 0%;
+        width: 50%;
+            height: 95%;
+            
+            background-image: url("static/robin_pic.jpg");
+            
+    } 
+</style>
+<style>
+#bird {
+  position: absolute; /* positon for the Robin image*/
+  top: 15%;
+  left: 2%;
+  
+}
+</style>
+
+<body>
+    <div class="border-box">
+     <img src="/static/house.svg" alt="house" width="80">
+     <img id ="bird" src="/static/bird icon.png" alt="bird-icon" width="80">
+      <h1>Home</h1>
+      <h2><a href="/">login</a></h2>
+       <input type="text" placeholder="search">
+     <div class="account-box">
+        <p> Welcome to the Centrala 
+        <br />Trust for Ornithology (CTO) 
+        <br />message board  here you can 
+        <br />post, view and edit, bird 
+        <br />sightings
+
+        <p><a href="create_an_account.html" id="create">Create an account</a>
+          </p>
+        <div class="image-container">
+              
+        </div>
+     </div>  
+
+   
+    </div>
+</body>
+</html>

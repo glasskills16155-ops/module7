@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+         body {
+            font-family: Georgia, Helvetica, sans-serif; /* font style for the page */
+        }   
+        .border-box {
+            border: 10px solid  rgb(39,83,23); /* style for the box for the backround */
+            height: 100vh;  
+            width: 99%;   
+            background-color: #F3F1E6; 
+        }
+    </style>
+</head>
+<style>
+    a{position: absolute; /* positon for the "back" link */
+        left: 2%;
+    }
+</style>
+<style>
+    .login-box {
+        position: absolute; /* style for the black box */
+        left: 20%;
+        top: 7%;
+        border: 10px solid  rgb(39,83,23);
+        height: 90%;   
+            width: 37%;    
+         background-color: #000000
+         
+    }
+</style>
+<style>
+    .fun-bird-fact{position: absolute; /* style for the fun bird fact box */
+        left: 64%;
+        top: 7%;
+        border: 10px solid  rgb(39,83,23);
+        height: 78%;  
+            width: 30%;   
+            background-color: #FDFFF5  
+    }
+</style>
+
+<style>
+  h2{position: relative; /* style for the bottom text of the 
+                          username and password box */
+        top: 0%;
+       left: 5%;
+       font-size: 180%; 
+    color: #FFFFFF;
+    
+  }
+</style>
+<style>
+    .account{position: absolute; /* positon for the "create an account" text */
+        top: 50%;
+       left: 21%;
+
+    }
+</style>
+<style>
+    h3{position: absolute; /* style for the username header*/
+        left: 16%;
+       top: 26%;
+       font-size: 120%;
+       color: #FFFFFF;
+    }
+    h4{position: relative; /* style for the password header */
+        left: 16%;
+       top: 38%;
+       font-size:  120%;
+       color: #FFFFFF;
+    }
+</style>
+<style>
+    input{position: relative; /* styel for the login boxes  */
+        width: 61%;       
+        height: 6%;
+        font-size: 130%; 
+            font-family: Georgia, Helvetica, sans-serif;
+            color:  #000000;
+           border-radius: 10px;
+           background-color: #FDFFF5;
+    
+    }
+    input::placeholder {
+                  color: black; /* color for the place holder text */
+                            }
+</style>
+<style>
+    .username{position: absolute; /* positon for the username box */
+        left: 16%;
+        top: 33%;
+
+    }
+</style>
+<style>
+   .password{position: absolute; /* positon for the password box */  
+            left:16%;
+            top: 60%;
+            }
+</style>
+<style>
+    .image-starling{position: relative; /* style for the starling image */
+        top: -1%;
+        right: -46%;
+        border: 5px solid  rgb(39,83,23);
+        width: 53%;
+        height: 44%;
+            background-image: url("static/starling_pic.png");  
+    }
+</style>
+<style>
+    .bird-type{position: relative; /* style for the type of bird text */
+        left: 5%;
+        top: -29%;
+        font-size: 245%;
+
+    }
+</style>
+<style>
+       h5{position: relative; /* style for the "fun fact" header */
+        top: -6%;
+        left: 2%;
+        font-size: 175%;
+
+       }
+</style>
+<style>
+   .fact{position: relative; /* style for the fun fact text */
+    top: -14%;
+    left: 2%;
+    font-size: 160%;
+    
+   }
+</style>
+<style>
+    button{position: absolute; /* style for the next button */
+      font-family: Georgia, Helvetica, sans-serif;
+      padding: 10px 15px;
+      left: 193%;
+      top: 93%;
+      border-radius: 10px;
+      text-decoration:underline;
+      color: rgb(85,26,139);
+      font-size: 200%;
+      border: none;
+      background: none;
+    }
+</style>
+<style>
+    .instructons{position: relative; /* styel for the bottom text in the black box */
+        left: 2%;
+        top: 56%;
+        font-size: 190%;
+        color: #FFFFFF;
+    }
+</style>
+<body>
+    <div class="border-box">
+    <h1>
+        <a href="home_page.html">back</a>
+    </h1>
+     <div class="login-box">
+     <h2>Welcome bird enthusiasts  please 
+         <br>login to view and edit your posts 
+       <p class= "account">create an account </p> 
+       <h3>Username</h3>
+       <h4>password</h4>
+      <form action="/post-page" method="POST">
+       <input type="text" name="username" placeholder="username" class="username">
+       <input type="text" name="password" placeholder="password" class="password">
+       <button type="submit">next</button>
+       </form>
+       <p class="instructons">Press the next arrow when you have submitted your username and password to view and edit your posts    
+       </p>
+     </h2>
+     </div>
+    <div class="fun-bird-fact">
+       <div class="image-starling"></div>
+        <p class="bird-type">Starling</p> 
+        <h5>fun fact</h5>
+        <p class="fact">Starlings are among the 
+            <br>most social of birds, and  
+            <br>this is particularly 
+            <br>noticeable in winter, when  
+            <br>they feed in flocks and 
+            <br>roost communally.</p>
+        
+    </div>
+      
+</body>
